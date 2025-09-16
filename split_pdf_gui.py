@@ -1,6 +1,5 @@
 import os
 import sys
-from typing import Optional
 import PyPDF2
 import pygame
 import tkinter as tk
